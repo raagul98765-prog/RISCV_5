@@ -1,0 +1,7 @@
+# Ignore simulation outputs
+*.vcd
+*.out
+
+# Optional: editor temp files
+*.log
+*.swp
